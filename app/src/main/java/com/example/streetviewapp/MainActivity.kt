@@ -20,7 +20,7 @@ class MainActivity : AppCompatActivity() {
 
         // Inicializar Places
         if (!Places.isInitialized()) {
-            Places.initialize(applicationContext, "AIzaSyAsRJ7saJHtt9ztHisvUvE8y71YD-Acrsk")
+            Places.initialize(applicationContext, "TESTE")
         }
 
         // Origem
